@@ -7,12 +7,14 @@ Eksperimen dilakukan untuk melatih model Transformer dengan berbagai konfigurasi
 
 ## 📂 Isi Repository
 - machine-translation-dengan-pytorch.ipynb → Notebook utama berisi kode training, evaluasi, dan eksperimen.  
+- DAFTAR GAMBAR OUTPUT.pdf → Kumpulan hasil output berupa grafik, tabel, dan ilustrasi hasil eksperimen.
 
 ---
 
 ## 🚀 Cara Menjalankan
 1. Clone repository ini:
-   ```bash [https://github.com/shafiiyyaa/machine_translation_dengan_Pytorch.git]
+   ```bash
+   https://github.com/shafiiyyaa/machine_translation_dengan_Pytorch.git
 
 2. Install dependensi:
    pip install torch sentencepiece sacrebleu pandas matplotlib
