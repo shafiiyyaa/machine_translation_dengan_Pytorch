@@ -1,17 +1,17 @@
-# Machine Translation dengan PyTorch
+# Implementasi Neural Machine Translation Menggunakan PyTorch
 
-Repo ini berisi implementasi Neural Machine Translation (NMT) berbasis PyTorch, menggunakan dataset English–Indonesian.  
-Eksperimen dilakukan untuk melatih model Transformer dengan berbagai konfigurasi (dropout, ukuran vocab, beam search, dll).
-
----
-
-## 📂 Isi Repository
-- machine-translation-dengan-pytorch.ipynb → Notebook utama berisi kode training, evaluasi, dan eksperimen.  
-- DAFTAR GAMBAR OUTPUT.pdf → Kumpulan hasil output berupa grafik, tabel, dan ilustrasi hasil eksperimen.
+Repository ini menyajikan implementasi Neural Machine Translation (NMT) berbasis PyTorch, dengan memanfaatkan dataset bahasa Inggris–Indonesia.
+Eksperimen dilakukan untuk melatih model Transformer melalui berbagai konfigurasi, seperti dropout, ukuran vocabulary, beam search, dan parameter lainnya.
 
 ---
 
-## 🚀 Cara Menjalankan
+## 📂 Konten Repository
+- machine-translation-dengan-pytorch.ipynb → Notebook utama yang mencakup kode pelatihan, evaluasi, serta eksperimen.
+- DAFTAR GAMBAR OUTPUT.pdf → Kompilasi hasil output dalam bentuk grafik, tabel, dan ilustrasi dari eksperimen yang dilakukan.
+
+---
+
+## 🚀 Panduan Penggunaan
 1. Clone repository ini:
    ```bash
    https://github.com/shafiiyyaa/machine_translation_dengan_Pytorch.git
@@ -21,7 +21,7 @@ Eksperimen dilakukan untuk melatih model Transformer dengan berbagai konfigurasi
 
 3. Jalankan notebook:
    - Upload dataset English–Indonesian ke environment (misalnya Kaggle/Colab).
-   - Buka dan jalankan machine-translation-dengan-pytorch.ipynb.
+   - Buka dan jalankan machine-translation-by-pytorch.ipynb.
 
 ## 📊 Eksperimen
 Eksperimen yang dilakukan meliputi:
@@ -32,4 +32,4 @@ Eksperimen yang dilakukan meliputi:
 - Evaluasi dengan SacreBLEU
 - Perbandingan beam search size terhadap kualitas terjemahan
 
-Detail hasil eksperimen dapat dilihat pada folder gambar_output
+Detail hasil eksperimen dapat dilihat pada folder output.
