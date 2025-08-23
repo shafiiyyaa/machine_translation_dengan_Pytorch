@@ -13,7 +13,7 @@ Eksperimen dilakukan untuk melatih model Transformer dengan berbagai konfigurasi
 ## 🚀 Cara Menjalankan
 1. Clone repository ini:
    ```bash
-   https://github.com/nailafath/Machine_Translation_dengan_PyTorch
+(https://github.com/shafiiyyaa/machine_translation_dengan_Pytorch.git)
 
 2. Install dependensi:
    pip install torch sentencepiece sacrebleu pandas matplotlib
